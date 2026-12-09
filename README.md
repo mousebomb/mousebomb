@@ -34,6 +34,12 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 ## 📝 最新博客文章 · Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [MBAI：生图、视频、语音本地部署一站式平台](https://flashj.cn/mbai-platform.html) - 2026-12-08
+  - [MBAI: a one-stop platform for local deployment of image generation, video, and voice](https://flashj.cn/en/mbai-platform.html)
+
+- [SMTP 时代：代码可以公开，但我的提示词必须私有](https://flashj.cn/smtp-show-me-the-prompt.html) - 2026-12-08
+  - [The SMTP Era: Code Can Be Public, but My Prompts Must Stay Private](https://flashj.cn/en/smtp-show-me-the-prompt.html)
+
 - [从AI发展视角对教育减负的一点思考](https://flashj.cn/shuangjian-education-rlhf-to-rlvr.html) - 2026-11-26
   - [Easing the Academic Burden: A View from AI's Evolution](https://flashj.cn/en/shuangjian-education-rlhf-to-rlvr.html)
 
@@ -42,12 +48,6 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 
 - [知识小镇：给女儿做的数学大富翁](https://flashj.cn/studytown.html) - 2026-11-06
   - [Study Town: A Math Monopoly I Made for My Daughter](https://flashj.cn/en/studytown.html)
-
-- [AI的80分之后](https://flashj.cn/ai-80-fen-zhi-hou.html) - 2026-11-05
-  - [After AI's 80 Points](https://flashj.cn/en/ai-80-fen-zhi-hou.html)
-
-- [清理堆积十余年的站点遗产，送走 PHP5.6](https://flashj.cn/php5-no-patch-legacy-cleanup.html) - 2026-10-22
-  - [Clearing out a decade of accumulated site legacy, and saying goodbye to PHP5.6](https://flashj.cn/en/php5-no-patch-legacy-cleanup.html)
 <!-- BLOG-POST-LIST:END -->
   
 
