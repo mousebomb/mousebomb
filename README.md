@@ -34,6 +34,9 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 ## 📝 最新博客文章 · Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [用AI把27种脉象画成波形图](https://flashj.cn/ai-tcm-pulse-atlas.html) - 2026-12-10
+  - [Using AI to Turn the 27 Pulse Types into Waveform Charts](https://flashj.cn/en/ai-tcm-pulse-atlas.html)
+
 - [MBAI：生图、视频、语音本地部署一站式平台](https://flashj.cn/mbai-platform.html) - 2026-12-08
   - [MBAI: a one-stop platform for local deployment of image generation, video, and voice](https://flashj.cn/en/mbai-platform.html)
 
@@ -45,9 +48,6 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 
 - [睿睿与氛围创作](https://flashj.cn/laurel-vibe-creation.html) - 2026-11-22
   - [Laurel's Vibe Creations](https://flashj.cn/en/laurel-vibe-creation.html)
-
-- [知识小镇：给女儿做的数学大富翁](https://flashj.cn/studytown.html) - 2026-11-06
-  - [Study Town: A Math Monopoly I Made for My Daughter](https://flashj.cn/en/studytown.html)
 <!-- BLOG-POST-LIST:END -->
   
 
