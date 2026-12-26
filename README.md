@@ -34,8 +34,8 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 ## 📝 最新博客文章 · Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [安娜的档案谢幕，大模型无法获得「意根」](https://flashj.cn/annas-archive-farewell-ai-yigen.html) - 2026-12-23
-  - [Anna's Archive Bows Out; LLMs Can't Obtain the "Mind"](https://flashj.cn/en/annas-archive-farewell-ai-yigen.html)
+- [安娜的谢幕，Anthropic 的癫狂，训练不出的意根](https://flashj.cn/annas-archive-farewell-ai-yigen.html) - 2026-12-23
+  - [Anna's Farewell, Anthropic's Madness, the Untrainable "Mind"](https://flashj.cn/en/annas-archive-farewell-ai-yigen.html)
 
 - [用AI把27种脉象画成波形图](https://flashj.cn/ai-tcm-pulse-atlas.html) - 2026-12-10
   - [Using AI to Turn the 27 Pulse Types into Waveform Charts](https://flashj.cn/en/ai-tcm-pulse-atlas.html)
