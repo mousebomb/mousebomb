@@ -34,6 +34,9 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 ## 📝 最新博客文章 · Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Orca 与 Paseo 调研与横向比对](https://flashj.cn/orca-vs-paseo.html) - 2026-12-27
+  - [Orca vs. Paseo: Research and Comparison](https://flashj.cn/en/orca-vs-paseo.html)
+
 - [安娜的谢幕，Anthropic 的癫狂，训练不出的意根](https://flashj.cn/annas-archive-farewell-ai-yigen.html) - 2026-12-23
   - [Anna's Farewell, Anthropic's Madness, the Untrainable "Mind"](https://flashj.cn/en/annas-archive-farewell-ai-yigen.html)
 
@@ -45,9 +48,6 @@ Born in the late 80s, Aquarius. A typical web junkie, workaholic and geek. Hardc
 
 - [SMTP 时代：代码可以公开，但我的提示词必须私有](https://flashj.cn/smtp-show-me-the-prompt.html) - 2026-12-08
   - [The SMTP Era: Code Can Be Public, but My Prompts Must Stay Private](https://flashj.cn/en/smtp-show-me-the-prompt.html)
-
-- [从AI发展视角对教育减负的一点思考](https://flashj.cn/shuangjian-education-rlhf-to-rlvr.html) - 2026-11-26
-  - [Easing the Academic Burden: A View from AI's Evolution](https://flashj.cn/en/shuangjian-education-rlhf-to-rlvr.html)
 <!-- BLOG-POST-LIST:END -->
   
 
